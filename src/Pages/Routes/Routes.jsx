@@ -1,6 +1,6 @@
 import React from 'react';
 import { createBrowserRouter } from "react-router";
-import { RouterProvider } from "react-router-dom";
+
 
 import Root from '../Root/Root';
 import Home from '../Home/Home';
@@ -24,22 +24,22 @@ export const router = createBrowserRouter([
       {
         index: true,
         path: "/",
-        loader: () => fetch("AppData.json"),
+        loader: () => fetch("/AppData.json"),
         Component: Home
       },
       {
         path: "/apps",
-        loader: () => fetch("AllData.json"),
+        loader: () => fetch("/AllData.json"),
         Component: AllApps
       },
       {
         path: "/appdetails/:id",
-        loader: () => fetch("AllData.json"),
+        loader: () => fetch("/AllData.json"),
         Component: Appdetails
       },
       {
         path: "/installed",
-        loader: () => fetch("AllData.json"),
+        loader: () => fetch("/AllData.json"),
         Component: Installed
       },
       {
@@ -47,7 +47,7 @@ export const router = createBrowserRouter([
         Component: NoApp
       },
       {
-        path: "/apps/*",
+        path: "apps/*",
         Component: NoApp
       }
     ]

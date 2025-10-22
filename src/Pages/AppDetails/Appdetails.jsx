@@ -10,9 +10,9 @@ import 'react-toastify/dist/ReactToastify.css';
 const Appdetails = () => {
     const data = useLoaderData();
     const { id } = useParams();
-    const appId = parseInt(id);
+    const appId =String(id);
 
-    const singleApp = data.find(app => app.id === appId);
+    const singleApp = data.find(app => String(app.id) === appId);
 
     const ratingsData = singleApp.ratings.map(r => ({
         name: r.name,
@@ -23,13 +23,13 @@ const Appdetails = () => {
 
     useEffect(() => {
         const savedApps = JSON.parse(localStorage.getItem('installedApps'));
-        const alreadyInstalled = savedApps.some(app => app.id === singleApp.id);
+        const alreadyInstalled = savedApps.some(app => String(app.id )=== String(singleApp.id));
         setIsInstalled(alreadyInstalled);
     }, [singleApp.id]);
 
     const handleInstall = () => {
         const savedApps = JSON.parse(localStorage.getItem('installedApps')) ;
-        const alreadyInstalled = savedApps.some(app => app.id === singleApp.id);
+        const alreadyInstalled = savedApps.some(app => String(app.id) === String(singleApp.id));
 
         if (!alreadyInstalled) {
             savedApps.push(singleApp);
