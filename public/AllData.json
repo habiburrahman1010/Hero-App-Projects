@@ -1,0 +1,506 @@
+[
+  {
+    "image": "/image/image1.png",
+    "title": "TaskMate",
+    "companyName": "Productify Inc.",
+    "id": 1,
+    "description": "TaskMate helps you organize your daily tasks efficiently and boosts productivity.",
+    "size": 25,
+    "reviews": 1240,
+    "ratingAvg": 4.5,
+    "downloads": 50000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 600 }
+    ]
+  },
+  {
+    "image": "/image/image2.png",
+    "title": "FitLife",
+    "companyName": "HealthSync",
+    "id": 2,
+    "description": "Your ultimate fitness companion with workout tracking and meal planning.",
+    "size": 40,
+    "reviews": 1890,
+    "ratingAvg": 4.7,
+    "downloads": 95000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 1050 }
+    ]
+  },
+  {
+    "image": "/image/image3.png",
+    "title": "StudyFlow",
+    "companyName": "EduCore Labs",
+    "id": 3,
+    "description": "An AI-powered study planner for students to manage time effectively.",
+    "size": 30,
+    "reviews": 900,
+    "ratingAvg": 4.3,
+    "downloads": 32000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 360 }
+    ]
+  },
+  {
+    "image": "/image/image4.jpg",
+    "title": "FoodSnap",
+    "companyName": "SnapSoft",
+    "id": 4,
+    "description": "Discover recipes by snapping a photo of your ingredients.",
+    "size": 20,
+    "reviews": 2120,
+    "ratingAvg": 4.6,
+    "downloads": 120000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 1290 }
+    ]
+  },
+  {
+    "image": "/image/image5.png",
+    "title": "MindSpace",
+    "companyName": "ZenTech",
+    "id": 5,
+    "description": "Guided meditation and mindfulness sessions for stress relief.",
+    "size": 18,
+    "reviews": 780,
+    "ratingAvg": 4.1,
+    "downloads": 27000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 240 },
+      { "name": "5 star", "count": 290 }
+    ]
+  },
+  {
+    "image": "/image/image6.png",
+    "title": "TravelNest",
+    "companyName": "GlobeTrek",
+    "id": 6,
+    "description": "Plan your travels, find hidden gems, and book affordable stays.",
+    "size": 50,
+    "reviews": 3330,
+    "ratingAvg": 4.8,
+    "downloads": 155000,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 740 },
+      { "name": "5 star", "count": 2400 }
+    ]
+  },
+  {
+    "image": "/image/image7.png",
+    "title": "BudgetBuddy",
+    "companyName": "FinGrow",
+    "id": 7,
+    "description": "Track your expenses and manage your budget with ease.",
+    "size": 27,
+    "reviews": 1540,
+    "ratingAvg": 4.4,
+    "downloads": 64000,
+    "ratings": [
+      { "name": "1 star", "count": 45 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 210 },
+      { "name": "4 star", "count": 450 },
+      { "name": "5 star", "count": 755 }
+    ]
+  },
+  {
+    "image": "/image/image8.jpg",
+    "title": "NoteStack",
+    "companyName": "QuickWrite",
+    "id": 8,
+    "description": "A fast and clean note-taking app for creative minds and professionals.",
+    "size": 15,
+    "reviews": 1200,
+    "ratingAvg": 4.2,
+    "downloads": 41000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 55 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 590 }
+    ]
+  },
+  {
+    "image": "/image/image9.png",
+    "title": "PhotoCraft",
+    "companyName": "Pixello Studio",
+    "id": 9,
+    "description": "Edit photos effortlessly with AI-powered filters and effects.",
+    "size": 35,
+    "reviews": 2870,
+    "ratingAvg": 4.6,
+    "downloads": 130000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 230 },
+      { "name": "4 star", "count": 620 },
+      { "name": "5 star", "count": 1860 }
+    ]
+  },
+  {
+    "image": "/image/image10.jpg",
+    "title": "Readify",
+    "companyName": "BookVerse Labs",
+    "id": 10,
+    "description": "Discover and track books you love with personalized recommendations.",
+    "size": 22,
+    "reviews": 1650,
+    "ratingAvg": 4.5,
+    "downloads": 72000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 840 }
+    ]
+  },
+  {
+    "image": "/image/image11.png",
+    "title": "SleepWell",
+    "companyName": "Calmify",
+    "id": 11,
+    "description": "Fall asleep faster with soothing sounds and guided sleep sessions.",
+    "size": 28,
+    "reviews": 1920,
+    "ratingAvg": 4.7,
+    "downloads": 95000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 1080 }
+    ]
+  },
+  {
+    "image": "/image/image12.png",
+    "title": "CodeNest",
+    "companyName": "DevSpace",
+    "id": 12,
+    "description": "Learn programming interactively with challenges and instant feedback.",
+    "size": 45,
+    "reviews": 2700,
+    "ratingAvg": 4.8,
+    "downloads": 140000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 1775 }
+    ]
+  },
+  {
+    "image": "/image/image13.png",
+    "title": "PetPal",
+    "companyName": "PawLabs",
+    "id": 13,
+    "description": "Track your pet’s health, schedule vet visits, and share cute moments.",
+    "size": 33,
+    "reviews": 880,
+    "ratingAvg": 4.3,
+    "downloads": 37000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 160 },
+      { "name": "4 star", "count": 260 },
+      { "name": "5 star", "count": 370 }
+    ]
+  },
+  {
+    "image": "/image/image14.jpg",
+    "title": "ShopSmart",
+    "companyName": "BuyEase",
+    "id": 14,
+    "description": "Compare prices across stores and get smart shopping deals instantly.",
+    "size": 29,
+    "reviews": 3100,
+    "ratingAvg": 4.5,
+    "downloads": 125000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 110 },
+      { "name": "3 star", "count": 260 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 1860 }
+    ]
+  },
+  {
+    "image": "/image/image15.jpg",
+    "title": "GoalPath",
+    "companyName": "LifeTrack Inc.",
+    "id": 15,
+    "description": "Set and achieve personal goals with habit tracking and motivation tools.",
+    "size": 25,
+    "reviews": 1450,
+    "ratingAvg": 4.4,
+    "downloads": 61000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 460 },
+      { "name": "5 star", "count": 660 }
+    ]
+  },
+  {
+    "image": "/image/image16.jpg",
+    "title": "LangGuru",
+    "companyName": "PolyLingua",
+    "id": 16,
+    "description": "Learn new languages with AI-powered conversation practice.",
+    "size": 38,
+    "reviews": 2990,
+    "ratingAvg": 4.7,
+    "downloads": 133000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 210 },
+      { "name": "4 star", "count": 670 },
+      { "name": "5 star", "count": 2040 }
+    ]
+  },
+  {
+    "image": "/image/image17.png",
+    "title": "CookEase",
+    "companyName": "HomeChef Co.",
+    "id": 17,
+    "description": "Step-by-step cooking guides with smart grocery list integration.",
+    "size": 32,
+    "reviews": 2150,
+    "ratingAvg": 4.6,
+    "downloads": 118000,
+    "ratings": [
+      { "name": "1 star", "count": 35 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 240 },
+      { "name": "4 star", "count": 650 },
+      { "name": "5 star", "count": 1145 }
+    ]
+  },
+  {
+    "image": "/image/image18.png",
+    "title": "WorkZen",
+    "companyName": "Focusly",
+    "id": 18,
+    "description": "Stay focused at work with ambient sounds and Pomodoro timers.",
+    "size": 24,
+    "reviews": 1250,
+    "ratingAvg": 4.3,
+    "downloads": 52000,
+    "ratings": [
+      { "name": "1 star", "count": 45 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 380 },
+      { "name": "5 star", "count": 575 }
+    ]
+  },
+  {
+    "image": "/image/image19.png",
+    "title": "Artify",
+    "companyName": "Visionary Apps",
+    "id": 19,
+    "description": "Create stunning digital art with easy-to-use creative tools.",
+    "size": 44,
+    "reviews": 2600,
+    "ratingAvg": 4.7,
+    "downloads": 142000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 190 },
+      { "name": "4 star", "count": 680 },
+      { "name": "5 star", "count": 1630 }
+    ]
+  },
+  {
+    "image": "/image/image20.png",
+    "title": "DriveSafe",
+    "companyName": "AutoSecure",
+    "id": 20,
+    "description": "Enhance your driving safety with real-time alerts and trip reports.",
+    "size": 36,
+    "reviews": 1750,
+    "ratingAvg": 4.4,
+    "downloads": 81000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 930 }
+    ]
+  },
+  {
+    "image": "/image/image21.png",
+    "title": "QuizMaster",
+    "companyName": "EduSpark",
+    "id": 21,
+    "description": "Challenge your brain with daily quizzes and trivia across topics.",
+    "size": 27,
+    "reviews": 1920,
+    "ratingAvg": 4.2,
+    "downloads": 65000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 230 },
+      { "name": "4 star", "count": 480 },
+      { "name": "5 star", "count": 1090 }
+    ]
+  },
+  {
+    "image": "/image/image22.png",
+    "title": "Plantify",
+    "companyName": "GreenLabs",
+    "id": 22,
+    "description": "Identify and care for plants with AI-driven insights and reminders.",
+    "size": 26,
+    "reviews": 1390,
+    "ratingAvg": 4.5,
+    "downloads": 59000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 460 },
+      { "name": "5 star", "count": 675 }
+    ]
+  },
+  {
+    "image": "/image/image23.png",
+    "title": "SafeVault",
+    "companyName": "SecureSoft",
+    "id": 23,
+    "description": "Keep passwords and personal data secure with end-to-end encryption.",
+    "size": 18,
+    "reviews": 1100,
+    "ratingAvg": 4.6,
+    "downloads": 49000,
+    "ratings": [
+      { "name": "1 star", "count": 15 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 160 },
+      { "name": "4 star", "count": 420 },
+      { "name": "5 star", "count": 475 }
+    ]
+  },
+  {
+    "image": "/image/image24.png",
+    "title": "MoveOn",
+    "companyName": "FitJourney",
+    "id": 24,
+    "description": "Track your steps, calories, and workouts to stay healthy every day.",
+    "size": 31,
+    "reviews": 2380,
+    "ratingAvg": 4.6,
+    "downloads": 103000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 210 },
+      { "name": "4 star", "count": 620 },
+      { "name": "5 star", "count": 1450 }
+    ]
+  },
+  {
+    "image": "/image/image25.png",
+    "title": "Eventify",
+    "companyName": "PlanPro",
+    "id": 25,
+    "description": "Find, plan, and organize local or virtual events effortlessly.",
+    "size": 37,
+    "reviews": 1820,
+    "ratingAvg": 4.3,
+    "downloads": 74000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 210 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 980 }
+    ]
+  },
+  {
+    "image": "/image/image26.png",
+    "title": "TimeTrack",
+    "companyName": "Workly Inc.",
+    "id": 26,
+    "description": "Track your working hours and boost efficiency with analytics.",
+    "size": 23,
+    "reviews": 1340,
+    "ratingAvg": 4.4,
+    "downloads": 62000,
+    "ratings": [
+      { "name": "1 star", "count": 35 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 430 },
+      { "name": "5 star", "count": 615 }
+    ]
+  },
+  {
+    "image": "/image/image27.jpg",
+    "title": "TuneWave",
+    "companyName": "SoundFlow",
+    "id": 27,
+    "description": "Stream music seamlessly with personalized playlists and offline mode.",
+    "size": 42,
+    "reviews": 3900,
+    "ratingAvg": 4.8,
+    "downloads": 185000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 260 },
+      { "name": "4 star", "count": 740 },
+      { "name": "5 star", "count": 2770 }
+    ]
+  },
+  {
+    "image": "/image/image28.jpg",
+    "title": "ChatLink",
+    "companyName": "ComNet Labs",
+    "id": 28,
+    "description": "Connect instantly with friends and communities worldwide.",
+    "size": 34,
+    "reviews": 4200,
+    "ratingAvg": 4.7,
+    "downloads": 210000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 260 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 2910 }
+    ]
+  }
+]

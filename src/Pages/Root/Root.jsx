@@ -6,7 +6,7 @@ import Navbar from '../../Components/Header/Navbar';
 
 const Root = () => {
     return (
-        <div>
+        <div className='md:max-w-3/4 mx-auto'>
 
             <Navbar></Navbar>
             <Outlet></Outlet>

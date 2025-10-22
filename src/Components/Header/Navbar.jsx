@@ -2,9 +2,21 @@ import React from 'react';
 
 import Logoimage from '../../assets/logo.png';
 import { BsGithub } from "react-icons/bs";
+import { Link } from 'react-router';
 
 
 const Navbar = () => {
+
+
+    const links = <>
+
+
+
+        <Link to='/'> <li className='m-2'>Home</li></Link>
+        <Link to='/apps'> <li className='m-2'>Apps</li></Link>
+        <Link to='/installed'> <li className='m-2'>Instalition</li></Link>
+    </>
+
     return (
 
         <div className="navbar bg-base-100 shadow-sm">
@@ -16,9 +28,9 @@ const Navbar = () => {
                     <ul
                         tabIndex="-1"
                         className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-                        <li><a>Item 1</a></li>
-
-                        <li><a>Item 2</a></li>
+                        {
+                            links
+                        }
                     </ul>
                 </div>
                 <div className='flex justify-center items-center gap-2'>
@@ -28,13 +40,14 @@ const Navbar = () => {
             </div>
             <div className="navbar-center hidden lg:flex">
                 <ul className="menu menu-horizontal px-1">
-                    <li><a>Item 1</a></li>
+                    {
 
-                    <li><a>Item 2</a></li>
+                        links
+                    }
                 </ul>
             </div>
             <div className="navbar-end">
-                <a href='https://github.com/habiburrahman1010'  target="_blank" className="btn text-white bg-linear-to-r from-[#632EE3] to-[#9F62F2] "><BsGithub /> Contribute</a>
+                <a href='https://github.com/habiburrahman1010' target="_blank" className="btn text-white bg-linear-to-r from-[#632EE3] to-[#9F62F2] "><BsGithub /> Contribute</a>
             </div>
         </div>
 
