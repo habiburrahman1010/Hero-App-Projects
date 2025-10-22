@@ -13,10 +13,10 @@ const Banner = () => {
                 <h2 className='font-bold text-5xl'>We Build <span className='bg-linear-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent'>Productive</span> Apps</h2>
                 <p className='my-8 w-3/4 mx-auto'>At HERO.IO , we craft innovative apps designed to make everyday life simpler, smarter, and more exciting.Our goal is to turn your ideas into digital experiences that truly make an impact.</p>
 
-                <button className="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl bg-linear-to-r from-[#632EE3] to-[#9F62F2]  text-white mb-6"><FaGooglePlay />
-                    Google Play</button>
-                <button className="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl bg-linear-to-r from-[#632EE3] to-[#9F62F2]  text-white  mb-6"><FaAppStoreIos />
-                    App Store</button>
+                <a href='https://play.google.com/store/games?hl=en' target='blank'  className="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl bg-linear-to-r from-[#632EE3] to-[#9F62F2]  text-white mb-6"><FaGooglePlay />
+                    Google Play</a>
+                <a href='https://www.apple.com/app-store/' target='blank'   className="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl bg-linear-to-r from-[#632EE3] to-[#9F62F2]  text-white  mb-6"><FaAppStoreIos />
+                    App Store</a>
             </div>
 
             <div className=' flex justify-center'>

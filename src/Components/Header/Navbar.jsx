@@ -33,10 +33,10 @@ const Navbar = () => {
                         }
                     </ul>
                 </div>
-                <div className='flex justify-center items-center gap-2'>
+               <Link to={'/'}> <div className='flex justify-center items-center gap-2'>
                     <img className='w-[45px]' src={Logoimage} alt="logo" />
                     <a className=" text-xl font-bold bg-linear-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent">HERO.IO</a>
-                </div>
+                </div></Link>
             </div>
             <div className="navbar-center hidden lg:flex">
                 <ul className="menu menu-horizontal px-1">
